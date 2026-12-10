@@ -184,6 +184,19 @@
     "preview": null
   },
   {
+    "name": "userfind",
+    "icon": "web",
+    "kind": "GITHUB · TYPESCRIPT",
+    "blurb": "userfind — public GitHub project.",
+    "detail": "Public GitHub repository · main branch · updated 12/10/2026.",
+    "stack": [
+      "TypeScript"
+    ],
+    "repo": "https://github.com/b-1-o/userfind",
+    "site": null,
+    "id": "11"
+  },
+  {
     "name": "RYO",
     "icon": "web",
     "kind": "GITHUB · C++",
@@ -194,7 +207,7 @@
     ],
     "repo": "https://github.com/b-1-o/RYO",
     "site": null,
-    "id": "11"
+    "id": "12"
   },
   {
     "name": "-",
@@ -207,7 +220,7 @@
     ],
     "repo": "https://github.com/b-1-o/-",
     "site": "https://b-1-o.github.io/-/",
-    "id": "12"
+    "id": "13"
   },
   {
     "name": "fades.by.aro",
@@ -220,7 +233,7 @@
     ],
     "repo": "https://github.com/b-1-o/fades.by.aro",
     "site": "https://b-1-o.github.io/fades.by.aro/",
-    "id": "13"
+    "id": "14"
   },
   {
     "name": "Nina-s-Nails",
@@ -233,7 +246,7 @@
     ],
     "repo": "https://github.com/b-1-o/Nina-s-Nails",
     "site": "https://b-1-o.github.io/Nina-s-Nails/",
-    "id": "14"
+    "id": "15"
   },
   {
     "name": "osuext",
@@ -246,7 +259,7 @@
     ],
     "repo": "https://github.com/b-1-o/osuext",
     "site": null,
-    "id": "15"
+    "id": "16"
   },
   {
     "name": "nails",
@@ -259,7 +272,7 @@
     ],
     "repo": "https://github.com/b-1-o/nails",
     "site": "https://b-1-o.github.io/nails/",
-    "id": "16"
+    "id": "17"
   },
   {
     "name": "tata_bot",
@@ -272,7 +285,7 @@
     ],
     "repo": "https://github.com/b-1-o/tata_bot",
     "site": "https://tata-course-miniapp.vercel.app",
-    "id": "17"
+    "id": "18"
   },
   {
     "name": "B1O-TV",
@@ -290,7 +303,7 @@
     ],
     "repo": "https://github.com/b-1-o/B1O-TV",
     "site": null,
-    "id": "18"
+    "id": "19"
   },
   {
     "name": "cloud-project",
@@ -303,7 +316,7 @@
     ],
     "repo": "https://github.com/b-1-o/cloud-project",
     "site": "https://vixiny.pages.dev",
-    "id": "19"
+    "id": "20"
   },
   {
     "name": "Rubygram",
@@ -316,7 +329,7 @@
     ],
     "repo": "https://github.com/b-1-o/Rubygram",
     "site": null,
-    "id": "20"
+    "id": "21"
   },
   {
     "name": "Biogram",
@@ -334,7 +347,7 @@
     ],
     "repo": "https://github.com/b-1-o/Biogram",
     "site": null,
-    "id": "21"
+    "id": "22"
   },
   {
     "name": "my",
@@ -347,6 +360,6 @@
     ],
     "repo": "https://github.com/b-1-o/my",
     "site": "https://b-1-o.github.io/my/",
-    "id": "22"
+    "id": "23"
   }
 ]
